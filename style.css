@@ -1,0 +1,83 @@
+*{
+    padding:0px;
+    margin:0px;
+}
+.navbar{
+    height:20vh;
+    background-color: #0d47a1;
+    color: white;
+    font-size: 2rem;
+    text-align: center;
+    padding-top: 10vh;
+}
+body{
+    background-color: #1976d2;
+}
+.different-sections{
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    flex-direction: row;
+    padding-right: 10px;
+    margin: 0px 15px 0px 15px;
+}
+.different-sections h1{
+    color: white;
+    font-size: 1.9rem;
+    font-weight: 700;
+    text-align: center;
+}
+.tasks{
+    height: 60vh;
+    width:40vw;
+    border:2px solid white;
+    border-radius: 15%;
+    overflow-y: auto;
+}
+.complete-section{
+    height: 60vh;
+    width:30vw;
+    border:2px solid white;
+    border-radius: 15%;
+}
+.pending-section{
+    height: 60vh;
+    width: 30vw;
+    border:2px solid white;
+    border-radius: 15%;
+}
+.btn{
+    height: 4vh;
+    width: 6vw;
+    color: black;
+    background-color: lightblue;
+    border:0.5px solid white;
+    border-radius: 20%;
+}
+ul{
+    list-style:none;
+    padding:0;
+}
+li{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    margin: 10px;
+    padding: 8px;
+    font-size: 16px;
+    text-align: left;
+}
+input{
+    padding: 5px;
+    margin:10px;
+}
+button{
+    margin-left: 10px;
+    padding:5px;
+    cursor:pointer;
+    color: black;
+    background-color: lightblue;
+    border:0.5px solid white;
+    border-radius: 20%;
+}
